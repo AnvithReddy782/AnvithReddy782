@@ -1,0 +1,28 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="waveFill1" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.24"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="110" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="110" fill="#090d1a"/>
+    <path d="M0 58 C 220 20, 420 96, 660 56 C 880 18, 1040 84, 1200 48 L1200 110 L0 110 Z" fill="url(#waveFill1)"/>
+    <path d="M0 72 C 260 100, 500 32, 760 68 C 960 94, 1100 50, 1200 66" stroke="url(#waveGrad)" stroke-width="2" stroke-opacity="0.65" fill="none"/>
+    <text x="600" y="54" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0.4">
+      Building useful software, end to end.
+    </text>
+    <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" letter-spacing="1.2">
+      LET'S CONNECT &amp; SHIP SOMETHING REAL
+    </text>
+  </g>
+</svg>
