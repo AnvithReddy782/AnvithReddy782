@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,50:312e81,100:0891b2&text=Anvith%20Reddy%20Rondla&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Product%20%26%20AI%20Systems%20Builder&descAlignY=62&descSize=19&animation=fadeIn" width="100%" alt="Anvith Reddy Rondla" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:312e81,100:0891b2&section=header&text=Anvith%20Reddy%20Rondla&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Product%20and%20AI%20Systems%20Builder&descAlignY=62&descSize=19&animation=fadeIn" width="100%" alt="Anvith Reddy Rondla" />
 
 <a href="https://github.com/AnvithReddy782"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+AI+tools%2C+web+apps%2C+and+automation.;Mostly+TypeScript%2C+Next.js%2C+Python%2C+and+Gemini.;Open+to+interesting+problems+and+good+collaborations." alt="Typing tagline" /></a>
 
@@ -14,7 +14,7 @@
 
 <h2>Hi, I'm Anvith <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="waving hand" /></h2>
 
-<img align="right" alt="Coding animation" width="330" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" />
+<img align="right" alt="Coding animation" width="360" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" />
 
 <br />
 
@@ -25,20 +25,6 @@
 - Say hi at [anvith782@gmail.com](mailto:anvith782@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/anvith-reddy-rondla).
 
 <br clear="right" />
-
-<br />
-
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="54" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="54" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="54" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="54" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="54" />
-</div>
 
 <br />
 
@@ -96,6 +82,8 @@
 <h2>Tools I reach for</h2>
 
 <div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="220" alt="Floating tech stack" />
 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nextjs,react,vite,tailwind&perline=9" alt="Languages and frontend" /></a>
