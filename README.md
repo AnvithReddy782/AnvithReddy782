@@ -71,8 +71,8 @@ npx skills add AnvithReddy782/Lead-Generation
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,tailwind,nodejs,postgres,prisma,supabase,gcp,vercel&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,tailwind,nodejs,postgres,prisma,supabase,gcp,vercel&theme=light" alt="TypeScript, JavaScript, Python, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, Prisma, Supabase, Google Cloud and Vercel">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+    <img src="assets/tools-light.svg" alt="TypeScript, JavaScript, Python, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, Prisma, Supabase, Google Cloud and Vercel">
   </picture>
 </p>
 
