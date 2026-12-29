@@ -1,0 +1,127 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Anvith Reddy Rondla — Product and AI Systems Builder</title>
+  <desc id="desc">Hero banner for Anvith Reddy Rondla's GitHub profile featuring an obsidian grid background with electric indigo and cyan accents.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#0d1326"/>
+      <stop offset="100%" stop-color="#111028"/>
+    </linearGradient>
+
+    <radialGradient id="orbIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 70) rotate(25) scale(460 280)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 220) rotate(-18) scale(420 260)">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(10) scale(340 220)">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="48%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+
+    <linearGradient id="frameBorder" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base obsidian canvas -->
+    <rect width="1200" height="300" fill="url(#bgGrad)"/>
+
+    <!-- Ambient glow orbs -->
+    <rect width="1200" height="300" fill="url(#orbIndigo)">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="300" fill="url(#orbCyan)">
+      <animate attributeName="opacity" values="0.9;0.68;0.9" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="300" fill="url(#orbViolet)"/>
+
+    <!-- Subtle engineering dot grid -->
+    <rect width="1200" height="300" fill="url(#dotGrid)"/>
+
+    <!-- Diagonal structural lines -->
+    <path d="M840 -20 L1020 320" stroke="#6366f1" stroke-opacity="0.14" stroke-width="1"/>
+    <path d="M900 -20 L1080 320" stroke="#06b6d4" stroke-opacity="0.12" stroke-width="1"/>
+    <path d="M960 -20 L1140 320" stroke="#a855f7" stroke-opacity="0.10" stroke-width="1"/>
+
+    <!-- Top glowing accent rail -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)"/>
+
+    <!-- Status eyebrow pill -->
+    <g transform="translate(88, 62)">
+      <rect x="0" y="0" width="232" height="30" rx="15" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#cbd5e1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">OPEN TO BUILDING</text>
+    </g>
+
+    <!-- Primary name -->
+    <text x="88" y="156" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2">
+      Anvith Reddy Rondla
+    </text>
+
+    <!-- Role subtitle -->
+    <text x="88" y="198" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="600" letter-spacing="2.2">
+      PRODUCT &amp; AI SYSTEMS BUILDER
+    </text>
+
+    <!-- Compact value line -->
+    <text x="88" y="238" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">
+      Shipping AI agents, multimodal OCR suites, and offline-first web software.
+    </text>
+
+    <!-- Right-side geometric system node emblem -->
+    <g transform="translate(1015, 150)">
+      <circle cx="0" cy="0" r="88" stroke="#334155" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <circle cx="0" cy="0" r="64" stroke="url(#accentBar)" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="36" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.7" stroke-width="1.5"/>
+
+      <!-- Orbiting pulse node -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-64" r="5" fill="#22d3ee"/>
+        <circle cx="55.4" cy="32" r="4" fill="#a855f7"/>
+        <circle cx="-55.4" cy="32" r="4" fill="#6366f1"/>
+      </g>
+
+      <!-- Monogram mark -->
+      <text x="0" y="9" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="26" font-weight="700" letter-spacing="1">&lt;/&gt;</text>
+    </g>
+
+    <!-- Bottom corner bar -->
+    <rect x="88" y="264" width="120" height="3" rx="1.5" fill="url(#accentBar)"/>
+    <text x="1112" y="271" text-anchor="end" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1">@AnvithReddy782</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="20" stroke="url(#frameBorder)" stroke-width="1.5"/>
+</svg>
